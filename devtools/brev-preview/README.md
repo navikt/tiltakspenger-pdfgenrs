@@ -108,7 +108,7 @@ Bak kulissene lager `versions.py` et git-worktree per ref under `~/.cache/tiltak
 Containerne er lette å kjenne igjen i `docker ps`:
 
 - De heter `pdfgenrs-devtools-<sha>` (eller `pdfgenrs-devtools-arbeidskatalog`).
-- De holder seg på portene **8092–8099** (8091 er wiremock i metarepoet), kun på 127.0.0.1.
+- De holder seg på portene **8092–8099** (8090–8091 står som margin), kun på 127.0.0.1.
 - De har labels som viser opphavet: `devtools.opphav`, `devtools.viser` (ref-en) og `devtools.kilde` (katalogen som er montert). Se dem med `docker inspect`, eller list alle med `docker ps --filter name=pdfgenrs-devtools`.
 
 Skulle en økt ha krasjet uten opprydding, er det trygt å fjerne alt med `docker rm -f $(docker ps -aq --filter name=pdfgenrs-devtools)` — de gjenskapes ved behov.

@@ -12,7 +12,7 @@ PDF-generering for applikasjonene i tiltakspenger.
 Flagget `-d` brukes for at ikke terminalen skal låses til docker.
 Flagget `--build` brukes for å bygge imaget på nytt, som vil si at applikasjonen som kjøres opp er lik koden du har lokalt.
 
-* Pdfgenrs er også en del av skriptet `up.sh` i metarepoet og startes derfra.
+* Pdfgenrs er også en del av skriptet `up-min.sh` i metarepoet og startes derfra.
 
 ## Teste brevmalene
 

@@ -17,8 +17,8 @@ import time
 from common import REPO_ROOT, is_alive
 
 WORKTREES_DIR = os.path.expanduser("~/.cache/tiltakspenger-pdfgenrs-devtools/worktrees")
-# Containerne legges på et fast, dokumentert portspenn så de ikke går i beina på
-# andre tjenester: 8091 er wiremock i metarepoets compose, og 8090 lar vi stå som margin.
+# Containerne legges på et fast, dokumentert portspenn så de ikke går i beina på andre tjenester.
+# 8090 og 8091 lar vi stå som margin.
 CONTAINER_PORTS = range(8092, 8100)
 ref_instances = {}  # commit-sha -> {"url", "container", "worktree"}
 ref_lock = threading.Lock()
