@@ -190,8 +190,11 @@ INNHOLDSKRAV = {
         "forbyr": ["Med satsene for", "Tiltakspengene for 20", "Barnetillegget for", "Barnetillegg gis for hvert barn"],
     },
     # Samme personinfo og utsendingsdato som de andre vedtakene, uten klokkeslett.
-    "meldekortvedtak": {"krever": ["Navn:", "Emil Aremark", "Fødselsnummer:", "18. november 2024"], "forbyr": ["Iverksatt", "14:36"]},
+    # Flere meldeperioder står som punktliste i vedtaket, med endringen for korrigerte perioder og nettoutbetalingen til slutt.
+    "meldekortvedtak": {"krever": ["Navn:", "Emil Aremark", "Fødselsnummer:", "18. november 2024", "Vi har endret beregningen av tiltakspengene dine", "Fra og med 4. november 2024 til og med 10. november 2024: 1 690 kroner.", "Det er 338 kroner mindre enn før.", "Til sammen får du utbetalt 1 352 kroner nå.", "Slik har vi vurdert saken din", "tiltakspengeforskriften §§ 3, 5, 6, 10 og", "Korrigert meldekort fra og med 11. november 2024", "Før: Syk", "Før endringen var beløpet 846 kroner.", "nav.no/utbetalinger"], "forbyr": ["Iverksatt", "14:36", "Utbetalingsvedtak", "Totalt utbetalt", "kroner for mye"]},
     "meldekortvedtak--automatisk": {"krever": ["Automatisk behandlet"], "forbyr": ["Med vennlig hilsen", "Nav Tiltak Oslo"]},
+    "meldekortvedtak--en-periode": {"krever": ["Vi har beregnet tiltakspengene dine", "Du får 1 425 kroner i tiltakspenger for perioden", "fordi du deltar på Jobbklubb."], "forbyr": ["Barnetillegg", "Slik har vi vurdert saken din", "Korrigert", "Før:"]},
+    "meldekortvedtak--korrigering-reduksjon": {"krever": ["Vi har beregnet tiltakspengene dine på nytt for perioden", "Det er 712 kroner mindre enn før.", "Det betyr at du har fått utbetalt 712 kroner for mye."], "forbyr": ["Til sammen har du", "Slik har vi vurdert saken din"]},
     # Opphør der ingen av grunnene har hjemmeltekst: begrunnelsen står kun i tilleggsteksten.
     "vedtakOpphør--kun-fritekst": {"krever": ["Slik har vi vurdert saken din", "tiltakspengeforskriften § 3"]},
     # Flere avslagsgrunner står som punktliste etter «Grunnene er:»; én grunn står i konklusjonen etter «fordi». Hjemlene samles til slutt.
