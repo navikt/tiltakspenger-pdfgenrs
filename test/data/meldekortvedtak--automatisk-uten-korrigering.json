@@ -1,0 +1,208 @@
+{
+  "meldekortId": "meldekort_01JCQV1M22WR1D9VGC43MSRP0P",
+  "saksnummer": "202501011001",
+  "periode": {
+    "fraOgMed": "2024-11-04",
+    "tilOgMed": "2024-11-10"
+  },
+  "erAutomatiskBehandlet": true,
+  "saksbehandlerNavn": null,
+  "beslutterNavn": null,
+  "tiltak": [
+    "Jobbklubb"
+  ],
+  "iverksattTidspunkt": "2024-11-18T14:36:18.123",
+  "fødselsnummer": "25508631114",
+  "personalia": {
+    "ident": "25508631114",
+    "fornavn": "Emil",
+    "etternavn": "Aremark"
+  },
+  "datoForUtsending": "2024-11-18",
+  "totaltBelop": 1425,
+  "totalDifferanse": 1425,
+  "brevTekst": null,
+  "forhandsvisning": false,
+  "meldeperioder": [
+    {
+      "korrigering": false,
+      "periode": {
+        "fraOgMed": "2024-11-04",
+        "tilOgMed": "2024-11-10"
+      },
+      "beløp": 1425,
+      "beløpDiff": 1425,
+      "harBarnetillegg": false,
+      "dager": [
+        {
+          "dato": "2024-11-04",
+          "status": {
+            "forrige": null,
+            "gjeldende": "Deltatt",
+            "harEndring": true
+          },
+          "beløp": {
+            "forrige": null,
+            "gjeldende": 285,
+            "harEndring": true
+          },
+          "barnetillegg": {
+            "forrige": null,
+            "gjeldende": 0,
+            "harEndring": false
+          },
+          "prosent": {
+            "forrige": null,
+            "gjeldende": 100,
+            "harEndring": true
+          },
+          "harEndring": true
+        },
+        {
+          "dato": "2024-11-05",
+          "status": {
+            "forrige": null,
+            "gjeldende": "Deltatt",
+            "harEndring": true
+          },
+          "beløp": {
+            "forrige": null,
+            "gjeldende": 285,
+            "harEndring": true
+          },
+          "barnetillegg": {
+            "forrige": null,
+            "gjeldende": 0,
+            "harEndring": false
+          },
+          "prosent": {
+            "forrige": null,
+            "gjeldende": 100,
+            "harEndring": true
+          },
+          "harEndring": true
+        },
+        {
+          "dato": "2024-11-06",
+          "status": {
+            "forrige": null,
+            "gjeldende": "Deltatt",
+            "harEndring": true
+          },
+          "beløp": {
+            "forrige": null,
+            "gjeldende": 285,
+            "harEndring": true
+          },
+          "barnetillegg": {
+            "forrige": null,
+            "gjeldende": 0,
+            "harEndring": false
+          },
+          "prosent": {
+            "forrige": null,
+            "gjeldende": 100,
+            "harEndring": true
+          },
+          "harEndring": true
+        },
+        {
+          "dato": "2024-11-07",
+          "status": {
+            "forrige": null,
+            "gjeldende": "Deltatt",
+            "harEndring": true
+          },
+          "beløp": {
+            "forrige": null,
+            "gjeldende": 285,
+            "harEndring": true
+          },
+          "barnetillegg": {
+            "forrige": null,
+            "gjeldende": 0,
+            "harEndring": false
+          },
+          "prosent": {
+            "forrige": null,
+            "gjeldende": 100,
+            "harEndring": true
+          },
+          "harEndring": true
+        },
+        {
+          "dato": "2024-11-08",
+          "status": {
+            "forrige": null,
+            "gjeldende": "Deltatt",
+            "harEndring": true
+          },
+          "beløp": {
+            "forrige": null,
+            "gjeldende": 285,
+            "harEndring": true
+          },
+          "barnetillegg": {
+            "forrige": null,
+            "gjeldende": 0,
+            "harEndring": false
+          },
+          "prosent": {
+            "forrige": null,
+            "gjeldende": 100,
+            "harEndring": true
+          },
+          "harEndring": true
+        },
+        {
+          "dato": "2024-11-09",
+          "status": {
+            "forrige": null,
+            "gjeldende": "Ikke tiltaksdag",
+            "harEndring": true
+          },
+          "beløp": {
+            "forrige": null,
+            "gjeldende": 0,
+            "harEndring": true
+          },
+          "barnetillegg": {
+            "forrige": null,
+            "gjeldende": 0,
+            "harEndring": false
+          },
+          "prosent": {
+            "forrige": null,
+            "gjeldende": 0,
+            "harEndring": true
+          },
+          "harEndring": true
+        },
+        {
+          "dato": "2024-11-10",
+          "status": {
+            "forrige": null,
+            "gjeldende": "Ikke tiltaksdag",
+            "harEndring": true
+          },
+          "beløp": {
+            "forrige": null,
+            "gjeldende": 0,
+            "harEndring": true
+          },
+          "barnetillegg": {
+            "forrige": null,
+            "gjeldende": 0,
+            "harEndring": false
+          },
+          "prosent": {
+            "forrige": null,
+            "gjeldende": 0,
+            "harEndring": true
+          },
+          "harEndring": true
+        }
+      ]
+    }
+  ]
+}

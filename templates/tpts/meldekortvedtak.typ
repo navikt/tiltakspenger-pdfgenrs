@@ -15,7 +15,11 @@
 #let ytelse = if meldeperioder.any(mp => mp.harBarnetillegg) [tiltakspenger og barnetillegg] else [tiltakspenger]
 #let totalDifferanse = data.at("totalDifferanse", default: meldeperioder.map(mp => mp.beløpDiff).sum())
 
-#if harKorrigering [
+#if data.erAutomatiskBehandlet and harKorrigering [
+    = Automatisk korrigering av tiltakspengene dine
+] else if data.erAutomatiskBehandlet [
+    = Automatisk beregning av tiltakspengene dine
+] else if harKorrigering [
     = Vi har endret beregningen av tiltakspengene dine
 ] else [
     = Vi har beregnet tiltakspengene dine
