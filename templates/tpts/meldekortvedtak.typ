@@ -60,14 +60,14 @@
     brødtekst[Du får tiltakspenger fordi du deltar på #data.tiltak.first().]
 }
 
-#if "brevTekst" in data and data.brevTekst != none and data.brevTekst != "" [
+#if not data.erAutomatiskBehandlet and "brevTekst" in data and data.brevTekst != none and data.brevTekst != "" [
     #h2("Slik har vi vurdert saken din")
     #brødtekst[#medLinjeskift(data.brevTekst)]
 ]
 
 #brødtekst[Vedtaket er gjort etter arbeidsmarkedsloven § 13 første ledd og tiltakspengeforskriften §§ 3, 5, 6, 10 og 11.]
 
-#h2("Slik har vi beregnet utbetalingen")
+#h2(if data.erAutomatiskBehandlet { "Slik er utbetalingen beregnet" } else { "Slik har vi beregnet utbetalingen" })
 #brødtekst[Vi beregner utbetalingen ut fra opplysningene på meldekortet ditt. Tabellene viser hva du får for hver dag, i kroner. Andel av sats viser hvor stor del av dagsatsen du får. Ved fravær kan du få redusert sats eller ingen utbetaling for dagen.]
 #if harKorrigering {
     brødtekst[Når vi har endret noe for en dag, står den nye verdien i fet skrift og den gamle verdien under.]
