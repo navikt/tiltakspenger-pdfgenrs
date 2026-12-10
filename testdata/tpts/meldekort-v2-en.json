@@ -1,0 +1,101 @@
+{
+  "id": "meldekort_01JCQV1M22WR1D9VGC43MSRP0P",
+  "saksnummer": "202501011001",
+  "personalia": {
+    "ident": "25508631114"
+  },
+  "periode": {
+    "fraOgMed": "30.09.2024",
+    "tilOgMed": "13.10.2024"
+  },
+  "uke1": 40,
+  "uke2": 41,
+  "mottatt": "15.10.2024 13:05",
+  "antallTiltaksdager": 10,
+  "uker": [
+    {
+      "ukenummer": 40,
+      "fraOgMed": "30.09.2024",
+      "tilOgMed": "06.10.2024",
+      "dager": [
+        {
+          "ukedag": "Monday",
+          "dato": "30.09.2024",
+          "status": "DELTATT_UTEN_LØNN_I_TILTAKET"
+        },
+        {
+          "ukedag": "Tuesday",
+          "dato": "01.10.2024",
+          "status": "FRAVÆR_SYK"
+        },
+        {
+          "ukedag": "Wednesday",
+          "dato": "02.10.2024",
+          "status": "FRAVÆR_SYKT_BARN"
+        },
+        {
+          "ukedag": "Thursday",
+          "dato": "03.10.2024",
+          "status": "FRAVÆR_STERKE_VELFERDSGRUNNER_ELLER_JOBBINTERVJU"
+        },
+        {
+          "ukedag": "Friday",
+          "dato": "04.10.2024",
+          "status": "FRAVÆR_ANNET"
+        },
+        {
+          "ukedag": "Saturday",
+          "dato": "05.10.2024",
+          "status": "IKKE_BESVART"
+        },
+        {
+          "ukedag": "Sunday",
+          "dato": "06.10.2024",
+          "status": "IKKE_BESVART"
+        }
+      ]
+    },
+    {
+      "ukenummer": 41,
+      "fraOgMed": "07.10.2024",
+      "tilOgMed": "13.10.2024",
+      "dager": [
+        {
+          "ukedag": "Monday",
+          "dato": "07.10.2024",
+          "status": "DELTATT_MED_LØNN_I_TILTAKET"
+        },
+        {
+          "ukedag": "Tuesday",
+          "dato": "08.10.2024",
+          "status": "DELTATT_UTEN_LØNN_I_TILTAKET"
+        },
+        {
+          "ukedag": "Wednesday",
+          "dato": "09.10.2024",
+          "status": "DELTATT_UTEN_LØNN_I_TILTAKET"
+        },
+        {
+          "ukedag": "Thursday",
+          "dato": "10.10.2024",
+          "status": "FRAVÆR_GODKJENT_AV_NAV"
+        },
+        {
+          "ukedag": "Friday",
+          "dato": "11.10.2024",
+          "status": "DELTATT_MED_LØNN_I_TILTAKET"
+        },
+        {
+          "ukedag": "Saturday",
+          "dato": "12.10.2024",
+          "status": "IKKE_BESVART"
+        },
+        {
+          "ukedag": "Sunday",
+          "dato": "13.10.2024",
+          "status": "IKKE_BESVART"
+        }
+      ]
+    }
+  ]
+}
