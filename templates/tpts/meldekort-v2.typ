@@ -26,7 +26,7 @@
     #brødtekst[#data.periode.fraOgMed - #data.periode.tilOgMed]
 
     #brødtekst[
-        Ta kontakt med Nav hvis du er usikker på hvordan du skal fylle inn meldekortet (#navLenke("nav.no/kontaktoss")[nav.no/kontaktoss]).
+        Ta kontakt med Nav hvis du er usikker på hvordan du skal fylle ut meldekortet (#navLenke("nav.no/kontaktoss")[nav.no/kontaktoss]).
     ]
     #brødtekst[
         For å få utbetalt tiltakspenger må du som deltar på tiltak hos Nav, sende meldekort hver 14. dag. Vi bruker informasjonen til å regne ut hvor mye du skal ha utbetalt i tiltakspenger. Utbetalingen skjer normalt automatisk.
@@ -45,7 +45,7 @@
     #brødtekst[Du har #antallDager tiltaksdag#if antallDager != 1 [er] i denne perioden.]
     #brødtekst[Fyll ut meldekortet. Velg hva du har gjort i perioden.]
 
-    #h3([Er du usikker på hvilket valg du skal velge?])
+    #h3([Er du usikker på hva du skal velge?])
     #shadowBox[
         #brødtekst[*Når skal jeg velge «deltatt»?*]
         - #brødtekst[Du skal velge «deltatt» hvis du har deltatt i tiltaket som avtalt. Dette gjelder også dager du har gjennomført avtalt egenaktivitet som en del av tiltaket.]
@@ -63,15 +63,15 @@
         #brødtekst[*Når skal jeg velge «annet fravær»?*]
         - #brødtekst[Du skal velge «annet fravær» hvis du har vært fraværende hele eller deler av den aktuelle tiltaksdagen.]
         - #brødtekst[Du skal føre «annet fravær» hvis du ikke har gjennomført avtalt aktivitet eller egenaktivitet som er en del av tiltaket.]
-        - #brødtekst[Du skal velge «annet fravær» hvis du har arbeidet i stedet for å delta på tiltaket. For eksempel: Du har avtalt tiltakstid 09-15 og arbeidet fra 09-10 i stedet for å delta hele den avtalte tiden på tiltaket.]
+        - #brødtekst[Du skal velge «annet fravær» hvis du har arbeidet i stedet for å delta på tiltaket. For eksempel: Du har avtalt tiltakstid 09–15 og arbeidet fra 09–10 i stedet for å delta hele den avtalte tiden på tiltaket.]
         - #brødtekst[Du skal velge «annet fravær» hvis du har hatt fri/ferie utenom planlagt ferieperiode for tiltaket.]
         - #brødtekst[Du skal velge «annet fravær» hvis du venter på godkjenning av fravær. Du kan endre meldekortet senere når fraværet er godkjent av Nav-veilederen din.]
 
         #brødtekst[*Når skal jeg velge «lønnet arbeid»?*]
         - #brødtekst[Du deltar i et oppfølgingstiltak og veileder i tiltaket følger deg opp i det lønnede arbeidsforholdet. Du har dermed lønnet arbeid som en del av oppfølgingen i tiltaket ditt.]
 
-        #brødtekst[Eksempel:]
-        - #brødtekst[Du deltar i tiltaket Oppfølging eller Arbeid med støtte. Tiltaket innebærer oppmøte, men mest egenaktivitet. Du har fått lønnet arbeid 2 dager i uken og arbeider både dag og kveld. Veileder i tiltaket følger deg opp i arbeidsforholdet. Arbeidet er dermed en del av oppfølgingen i tiltaket ditt. Du har derfor ikke rett på tiltakspenger for dagene med lønnet arbeid, uavhengig av om arbeidet gjennomføres på dagtid eller kveldstid.]
+        #brødtekst[Eksempler:]
+        - #brødtekst[Du deltar i tiltaket Oppfølging eller Arbeid med støtte. Tiltaket innebærer oppmøte, men mest egenaktivitet. Du har fått lønnet arbeid 2 dager i uken og arbeider både dag og kveld. Veileder i tiltaket følger deg opp i arbeidsforholdet. Arbeidet er dermed en del av oppfølgingen i tiltaket ditt. Du har derfor ikke rett til tiltakspenger for dagene med lønnet arbeid, uavhengig av om arbeidet gjennomføres på dagtid eller kveldstid.]
         - #brødtekst[Du får ordinær lønn for tiden du deltar i tiltaket, for eksempel fra arbeidsgiveren der du gjennomfører arbeidstrening.]
         - #brødtekst[Du er i fag- og yrkesopplæring og har startet i lønnet arbeid som lærling. Du må velge «lønnet arbeid som en del av tiltaket» de dagene du mottar lærlinglønn.]
 
@@ -100,9 +100,9 @@
     #meldekortOppsummering(
         data.uker,
         (
-            deltatt: "Dager du deltok på tiltaket",
+            deltatt: "Dager du deltok på tiltaket:",
             fravær: "Dager du var borte fra tiltaket i perioden:",
-            lønn: "Dager du arbeidet i perioden:",
+            lønn: "Dager med lønnet arbeid som en del av tiltaket:",
             ukeTittel: uke => [Uke #uke.ukenummer (#uke.fraOgMed - #uke.tilOgMed)],
         ),
         meldekortLabelsNo,
