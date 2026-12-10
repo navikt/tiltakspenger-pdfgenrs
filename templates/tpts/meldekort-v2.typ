@@ -100,7 +100,7 @@
     #meldekortOppsummering(
         data.uker,
         (
-            deltatt: "Antall dager du deltok på tiltaket",
+            deltatt: "Dager du deltok på tiltaket",
             fravær: "Dager du var borte fra tiltaket i perioden:",
             lønn: "Dager du arbeidet i perioden:",
             ukeTittel: uke => [Uke #uke.ukenummer (#uke.fraOgMed - #uke.tilOgMed)],

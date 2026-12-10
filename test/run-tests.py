@@ -100,7 +100,7 @@ INNHOLDSKRAV = {
     "meldekort-korrigert-en": {"krever": ["National identity number:", "Received: 15 October 2024 at 13:05"], "forbyr": ["form ID"]},
     # Meldekort fra den nye utfyllingsflyten: oppsummeringen lister dagene per type og uke, og ubesvarte dager utelates.
     "meldekort-v2": {
-        "krever": ["Mottatt: 15. oktober 2024 kl. 13.05", "Meldekort for uke 40 og 41", "Du har 10 tiltaksdager i denne perioden.", "Antall dager du deltok på tiltaket", "Dager du var borte fra tiltaket i perioden:", "Dager du arbeidet i perioden:", "Uke 41 (07.10.2024 - 13.10.2024)", "Fravær godkjent av Nav", "Jeg bekrefter at jeg har gitt riktige opplysninger."],
+        "krever": ["Mottatt: 15. oktober 2024 kl. 13.05", "Meldekort for uke 40 og 41", "Du har 10 tiltaksdager i denne perioden.", "Dager du deltok på tiltaket", "Dager du var borte fra tiltaket i perioden:", "Dager du arbeidet i perioden:", "Uke 41 (07.10.2024 - 13.10.2024)", "Fravær godkjent av Nav", "Jeg bekrefter at jeg har gitt riktige opplysninger."],
         "forbyr": ["Med vennlig hilsen", "Meldekort-ID", "Ikke besvart", "Lørdag"],
     },
     "meldekort-v2-en": {

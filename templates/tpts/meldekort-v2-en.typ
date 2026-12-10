@@ -101,7 +101,7 @@
     #meldekortOppsummering(
         data.uker,
         (
-            deltatt: "Number of days you participated in the employment scheme",
+            deltatt: "Days you participated in the employment scheme",
             fravær: "Days you were absent from the employment scheme in the period:",
             lønn: "Days you worked in the period:",
             ukeTittel: uke => [Week #uke.ukenummer (#uke.fraOgMed - #uke.tilOgMed)],
