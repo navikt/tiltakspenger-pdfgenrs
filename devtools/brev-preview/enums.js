@@ -110,6 +110,8 @@ const ENUM_FELT = {
   "meldekort-korrigert": { "dager[].status": MELDEKORT_STATUS_NB },
   "meldekort-en": { "dager[].status": MELDEKORT_STATUS_EN },
   "meldekort-korrigert-en": { "dager[].status": MELDEKORT_STATUS_EN },
+  "meldekort-v2": { "uker[].dager[].status": MELDEKORT_STATUS_NB },
+  "meldekort-v2-en": { "uker[].dager[].status": MELDEKORT_STATUS_EN },
   vedtakAvslag: { "avslagsgrunner[]": AVSLAGSGRUNNER, "hjemler[].rettskilde": RETTSKILDE },
   stansvedtak: { "stansgrunner[]": STANSGRUNNER },
   vedtakOpphør: { "opphørsgrunner[]": OPPHØRSGRUNNER },

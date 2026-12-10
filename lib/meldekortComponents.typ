@@ -69,6 +69,67 @@ Spesifikke komponentert delt mellom meldekort.typ & meldekort-en.typ
     #text(fill: meldekortFarger.deltatt.border)[#sym.checkmark] #content
 ]
 
+/*
+Komponenter for meldekort-v2.typ & meldekort-v2-en.typ, som gjengir den nye utfyllingsflyten i meldekort-frontend.
+*/
+
+// Statusene som vises med type fravær i oppsummeringen, tilsvarer dagStatusMedFravær i meldekort-frontend
+#let fraværStatuser = (
+    "FRAVÆR_SYK",
+    "FRAVÆR_SYKT_BARN",
+    "FRAVÆR_STERKE_VELFERDSGRUNNER_ELLER_JOBBINTERVJU",
+    "FRAVÆR_GODKJENT_AV_NAV",
+    "FRAVÆR_ANNET",
+)
+
+// Beholder bare dagene med en av statusene, og utelater uker uten slike dager
+#let ukerMedStatus(uker, statuser) = {
+    uker
+        .map(uke => uke + (dager: uke.dager.filter(dag => dag.status in statuser)))
+        .filter(uke => uke.dager.len() > 0)
+}
+
+// Dagene per uke med ukedag, dato og eventuelt status i hver sin kolonne, slik som i oppsummeringen i meldekortet
+#let oppsummeringUker(uker, ukeTittel, labels: none) = {
+    let kolonner = if labels != none { (auto, auto, 1fr) } else { (auto, 1fr) }
+    block(fill: surface-subtle, inset: space-16, width: 100%, below: space-16)[
+        #grid(
+            columns: kolonner,
+            column-gutter: space-20,
+            row-gutter: space-8,
+            ..uker
+                .enumerate()
+                .map(((i, uke)) => (
+                    grid.cell(colspan: kolonner.len(), inset: (top: if i > 0 { space-8 } else { 0pt }))[*#ukeTittel(uke)*],
+                    ..uke
+                        .dager
+                        .map(dag => (
+                            [#dag.ukedag],
+                            [#dag.dato],
+                            ..if labels != none { ([#labels.at(dag.status, default: dag.status)],) },
+                        ))
+                        .flatten(),
+                ))
+                .flatten(),
+        )
+    ]
+}
+
+// Oppsummeringen fra «Se over og send inn», med en gruppe per type dag. Grupper uten dager utelates, slik som i meldekortet.
+#let meldekortOppsummering(uker, tekster, labels) = {
+    let grupper = (
+        (tekster.deltatt, ukerMedStatus(uker, ("DELTATT_UTEN_LØNN_I_TILTAKET",)), none),
+        (tekster.fravær, ukerMedStatus(uker, fraværStatuser), labels),
+        (tekster.lønn, ukerMedStatus(uker, ("DELTATT_MED_LØNN_I_TILTAKET",)), none),
+    )
+    for (tittel, gruppeUker, gruppeLabels) in grupper {
+        if gruppeUker.len() > 0 {
+            block(sticky: true, brødtekst[*#tittel*])
+            oppsummeringUker(gruppeUker, tekster.ukeTittel, labels: gruppeLabels)
+        }
+    }
+}
+
 #let meldekortTabell(dager, labels) = table(
     columns: (35%, 65%),
     stroke: none,

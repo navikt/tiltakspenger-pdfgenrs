@@ -98,6 +98,15 @@ INNHOLDSKRAV = {
     "meldekort-korrigert": {"krever": ["Meldekort for tiltakspenger", "Mottatt: 15. oktober 2024 kl. 13.05"], "forbyr": ["Med vennlig hilsen", "Meldekort-ID"]},
     "meldekort-en": {"krever": ["National identity number:", "Case number:", "Received: 15 October 2024 at 13:05"], "forbyr": ["form ID"]},
     "meldekort-korrigert-en": {"krever": ["National identity number:", "Received: 15 October 2024 at 13:05"], "forbyr": ["form ID"]},
+    # Meldekort fra den nye utfyllingsflyten: oppsummeringen lister dagene per type og uke, og ubesvarte dager utelates.
+    "meldekort-v2": {
+        "krever": ["Mottatt: 15. oktober 2024 kl. 13.05", "Meldekort for uke 40 og 41", "Du har 10 tiltaksdager i denne perioden.", "Antall dager du deltok på tiltaket", "Dager du var borte fra tiltaket i perioden:", "Dager du arbeidet i perioden:", "Uke 41 (07.10.2024 - 13.10.2024)", "Fravær godkjent av Nav", "Jeg bekrefter at jeg har gitt riktige opplysninger."],
+        "forbyr": ["Med vennlig hilsen", "Meldekort-ID", "Ikke besvart", "Lørdag"],
+    },
+    "meldekort-v2-en": {
+        "krever": ["Received: 15 October 2024 at 13:05", "Employment status form for week 40 and 41", "You have 10 days with employment scheme activities in this period.", "Week 41 (07.10.2024 - 13.10.2024)", "Absence approved by Nav", "I confirm that I have provided correct information."],
+        "forbyr": ["form ID", "No report", "Saturday"],
+    },
     "soknad": {
         "krever": ["Navn:", "Saksnummer:", "Sendt til Nav: 5. januar 2025 kl. 12.30", "Bor i Norge", "Bor i et annet EØS-land", "Bor utenfor EØS"],
         "forbyr": ["Med vennlig hilsen", "12:30", "barnet oppholder seg"],
