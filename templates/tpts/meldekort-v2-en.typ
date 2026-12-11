@@ -23,22 +23,22 @@
 
     = #title
 
-    #h2([Employment status form for week #data.uke1 and #data.uke2])
+    #h2([Employment status form for weeks #data.uke1 and #data.uke2])
     #brødtekst[#data.periode.fraOgMed - #data.periode.tilOgMed]
 
     #brødtekst[
-        Please contact Nav if you are not sure how to fill out the employment status form (#navLenke("nav.no/kontaktoss")[nav.no/kontaktoss]).
+        Contact Nav if you are not sure how to fill out the employment status form (#navLenke("nav.no/kontaktoss")[nav.no/kontaktoss]).
     ]
     #brødtekst[
-        To receive employment scheme benefits, all scheme participants must submit an employment status form every 14 days. We use this information to calculate your employment scheme benefits. The payment is normally processed automatically.
+        To get employment scheme benefits, you must submit an employment status form every 14 days. We use this information to calculate your payment. Payments are usually processed automatically.
     ]
     #brødtekst[
-        We share the information you provide in the employment status form with other systems within Nav, because this information is relevant for the follow-up you receive from Nav.
+        We share the information from your form with other systems in Nav because it is used for the follow-up you get from Nav.
     ]
 
     #h3([Thank you for being honest])
     #brødtekst[It is important that you give us correct information.]
-    #brødtekst[Read more about the importance of giving correct information (#navLenke("nav.no/endringer")[nav.no/endringer]).]
+    #brødtekst[Read more about why you must give correct information (#navLenke("nav.no/endringer/en")[nav.no/endringer/en]).]
 ]
 
 #block(below: space-26)[
@@ -49,49 +49,49 @@
     #h3([Not sure which option to choose?])
     #shadowBox[
         #brødtekst[*When do I select “participated”?*]
-        - #brødtekst[Please select “participated” if you participated in the employment scheme as agreed. This also applies to days when you carried out agreed self-directed activities as part of the employment scheme.]
+        - #brødtekst[Select “participated” if you took part in the scheme as agreed. This includes days when you did agreed self-directed activities as part of the scheme.]
 
-        #brødtekst[*When do I select “illness”?*]
-        - #brødtekst[Please select “sick” if you were too sick to participate in the employment scheme activity. You may be entitled to employment scheme benefits when you are sick. It is therefore very important that you specify this on the form.]
-        - #brødtekst[You will be paid the full benefit for the first 3 days you are sick. If you are sick more than 3 days, you will receive 75 percent of the full benefit payment for the rest of the employer liability period. An employer liability period is a total of 16 business days.]
-        - #brødtekst[You need a medical certificate in order to be entitled to employment scheme benefits beyond 3 days.]
+        #brødtekst[*When do I select “own illness”?*]
+        - #brødtekst[Select “own illness” if you were too sick to take part in the employment scheme. You can still get benefits when you are sick, so it is important to report this.]
+        - #brødtekst[You get full payment for the first 3 days you are sick. If you are sick for more than 3 days, you get 75 percent of full payment for the rest of the first 16 working days (the employer liability period).]
+        - #brødtekst[You need a doctor’s note (medical certificate) to get benefits for more than 3 days.]
 
         #brødtekst[*When do I select “sick child or sick child carer”?*]
-        - #brødtekst[Please select “Sick child or child carer” if you were unable to participate because your child or your child carer was sick.]
-        - #brødtekst[The same rules apply when your child or child carer is sick as when you are sick. This means you are entitled to full payment for the first three days and then 75 percent for the rest of the employer liability period.]
-        - #brødtekst[You must submit a medical certificate for your child or a certificate from your child carer from day 4 in order to be entitled to employment scheme benefits beyond 3 days.]
+        - #brødtekst[Select “sick child or sick child carer” if you could not take part because your child or child carer was sick.]
+        - #brødtekst[The same rules apply as when you are sick yourself. You get full payment for the first 3 days, and 75 percent for the rest of the first 16 working days (the employer liability period).]
+        - #brødtekst[From day 4, you must send a doctor’s note for your child, or a note from your child carer, to get benefits for more than 3 days.]
 
         #brødtekst[*When do I select “other absence”?*]
-        - #brødtekst[Please select “other absence” if you were absent for all or part of a day with employment scheme activities.]
-        - #brødtekst[Please select “other absence” if you did not carry out the agreed activity or self-directed activity that is part of the employment scheme.]
-        - #brødtekst[Please select “other absence” if you worked instead of participating in employment scheme activities. For example: Your agreed employment scheme participation is from 09:00 to 15:00, and you worked from 09:00 to 10:00 instead of participating in employment scheme activities the entire day.]
-        - #brødtekst[Please select “other absence” if you took time off/went on holiday outside of the scheduled holiday periods for the employment scheme.]
-        - #brødtekst[Please select “other absence” if you are waiting for approval of your absence. You can always change your employment status form later after your Nav counsellor has approved your absence.]
+        - #brødtekst[You were absent for all or part of a scheme day.]
+        - #brødtekst[You did not do the agreed activity or self-directed activity that is part of the scheme.]
+        - #brødtekst[You worked instead of taking part in the scheme. Example: Your agreed time is 09:00–15:00, and you worked 09:00–10:00 instead of attending for the full agreed time.]
+        - #brødtekst[You took time off or went on holiday outside the scheduled holiday periods.]
+        - #brødtekst[You are waiting for Nav to approve your absence. You can change the form later once your Nav counsellor has approved it.]
 
         #brødtekst[*When do I select “paid work”?*]
-        - #brødtekst[You participate in a follow-up scheme and your counsellor in the scheme follows you up in the paid employment. This means you have paid work as part of the follow-up in your employment scheme.]
+        - #brødtekst[You are in a follow-up scheme, and your counsellor supports you in your paid job. This means the paid work is part of your scheme.]
 
         #brødtekst[Examples:]
-        - #brødtekst[You participate in the employment scheme Oppfølging or Arbeid med støtte. The scheme involves attendance, but mostly self-directed activities. You have been given paid work 2 days a week and work both day and evening. Your counsellor in the scheme follows you up in the employment. The work is therefore part of the follow-up in your employment scheme. You are therefore not entitled to employment scheme benefits for the days with paid work, regardless of whether the work is carried out during the day or in the evening.]
-        - #brødtekst[You receive ordinary pay for the time you participate in the employment scheme, for example from the employer where you carry out work training.]
-        - #brødtekst[You are in vocational education and training and have started paid work as an apprentice. You must select “paid work as part of the employment scheme” on the days you receive apprentice pay.]
+        - #brødtekst[You are in the scheme “Oppfølging” or “Arbeid med støtte”. The scheme includes in-person meetings, but mostly self-directed activities. You have paid work 2 days a week, working both day and evening, and your counsellor supports you in the job. The work is part of your scheme. You cannot get employment scheme benefits for days you do paid work, even if you work in the evening.]
+        - #brødtekst[You get regular pay for the time you take part in the scheme, for example from the employer where you do work training.]
+        - #brødtekst[You are in vocational training and have started paid work as an apprentice. Select “paid work as part of the employment scheme” on the days you get apprentice pay.]
 
         #brødtekst[*When do I select “strong welfare reasons or job interview”?*]
-        - #brødtekst[You should choose this option if Nav has approved your absence from the programme on this day due to:]
+        - #brødtekst[Select this option if Nav has approved your absence from the programme on this day because of:]
             - #brødtekst[a job interview]
-            - #brødtekst[appointments with public support services]
-            - #brødtekst[a funeral or memorial service for an immediate family member]
-            - #brødtekst[other strong welfare reasons]
+            - #brødtekst[an appointment with public health or support services]
+            - #brødtekst[a funeral or memorial service for close family]
+            - #brødtekst[other serious personal or family reasons (strong welfare reasons)]
         - #brødtekst[Only your Nav counsellor can approve the absence — not the programme provider.]
     ]
 
-    #h3([Select what you did this day])
-    - #brødtekst[*Participated:* You participated in the employment scheme as agreed. Remember that self-directed activities that are part of the employment scheme should be reported as participated.]
+    #h3([Select what you did on this day])
+    - #brødtekst[*Participated:* You took part in the employment scheme as agreed. Self-directed activities that are part of the scheme also count as participated.]
     - #brødtekst[*Absence due to own illness:* You did not participate in the employment scheme because you were sick.]
     - #brødtekst[*Sick child or sick child carer*]
-    - #brødtekst[*Other absence:* You were absent for all or part of the day, or did not carry out the agreed activity.]
-    - #brødtekst[*Paid work as part of the employment scheme (not employment scheme benefits):* You have been in paid work for an employer, and the paid employment is part of the employment scheme.]
-    - #brødtekst[*Approved absence due to strong welfare reasons or job interview:* You have had absence approved by your counsellor at the Nav office, for example due to a doctor’s appointment, a funeral, illness in your immediate family or a job interview.]
+    - #brødtekst[*Other absence:* You were absent for all or part of the day, or did not do the agreed activity.]
+    - #brødtekst[*Paid work as part of the employment scheme (not employment scheme benefits):* You did paid work for an employer, and this job is part of your employment scheme.]
+    - #brødtekst[*Approved absence due to strong welfare reasons or job interview:* Your Nav counsellor has approved your absence, for example for a doctor’s appointment, a funeral, illness in your close family, or a job interview.]
 ]
 
 #block(below: space-26)[

@@ -7,7 +7,7 @@
 #let title = "Edited employment status form for employment scheme benefits"
 #show: dokument(title, lang: "en")
 
-#let labels = meldekortLabelsEn
+#let labels = meldekortLabelsEn + ("DELTATT_MED_LØNN_I_TILTAKET": "Paid work")
 
 #block(below: space-26, width: 100%)[
     #brevlogo
@@ -21,53 +21,53 @@
 
     = Employment status form for employment scheme benefits
 
-    #h2([#data.periode.fraOgMed - #data.periode.tilOgMed (week #(data.uke1)-#(data.uke2))])
+    #h2([#data.periode.fraOgMed - #data.periode.tilOgMed (weeks #(data.uke1)-#(data.uke2))])
 ]
 
 #block(below: space-26)[
     #h2([Edit employment status form])
 
     #shadowBox[
-        #h3("When do I select \"received pay\"?")
-        #brødtekst[If you receive pay (not employment scheme benefits) as part of your programme, choose "Received pay".]
+        #h3("When do I select “paid work”?")
+        #brødtekst[If you do paid work (not employment scheme benefits) as part of your programme, select “paid work”.]
     ]
 
     #shadowBox[
         #h3("When do I select “sick”?")
         #brødtekst[*Sick*]
-        - #brødtekst[Please select “sick” if you were too sick to participate in the employment scheme activity. You may be entitled to employment scheme benefits when you are sick. It is therefore very important that you specify this on the form.]
-        - #brødtekst[You will be paid the full benefit for the first 3 days you are sick. If you are sick more than 3 days, you will receive 75 percent of the full benefit payment for the rest of the employer liability period. An employer liability period is a total of 16 business days.]
-        - #brødtekst[You need a medical certificate in order to be entitled to employment scheme benefits beyond 3 days.]
+        - #brødtekst[Select “own illness” if you were too sick to take part in the employment scheme. You can still get benefits when you are sick, so it is important to report this.]
+        - #brødtekst[You get full payment for the first 3 days you are sick. If you are sick for more than 3 days, you get 75 percent of full payment for the rest of the first 16 working days (the employer liability period).]
+        - #brødtekst[You need a doctor’s note (medical certificate) to get benefits for more than 3 days.]
 
         #brødtekst[*Sick child or sick child carer*]
-        - #brødtekst[Please select “Sick child or child carer” if you were unable to participate because your child or your child carer was sick.]
-        - #brødtekst[The same rules apply when your child or child carer is sick as when you are sick. This means you are entitled to full payment for the first three days and then 75 percent for the rest of the employer liability period.]
-        - #brødtekst[You must submit a medical certificate for your child or a certificate from your child carer from day 4 in order to be entitled to employment scheme benefits beyond 3 days.]
+        - #brødtekst[Select “sick child or sick child carer” if you could not take part because your child or child carer was sick.]
+        - #brødtekst[The same rules apply as when you are sick yourself. You get full payment for the first 3 days, and 75 percent for the rest of the first 16 working days (the employer liability period).]
+        - #brødtekst[From day 4, you must send a doctor’s note for your child, or a note from your child carer, to get benefits for more than 3 days.]
     ]
 
     #shadowBox[
         #h3("When do I select absence?")
         #brødtekst[*Strong welfare reasons or job interview*]
-        - #brødtekst[You should choose this option if Nav has approved your absence from the programme on this day due to:]
+        - #brødtekst[Select this option if Nav has approved your absence from the programme on this day because of:]
             - #brødtekst[a job interview]
-            - #brødtekst[appointments with public support services]
-            - #brødtekst[a funeral or memorial service for an immediate family member]
-            - #brødtekst[other strong welfare reasons]
-        - #brødtekst[Only your Nav counsellor can approve your absence – not the programme provider.]
+            - #brødtekst[an appointment with public health or support services]
+            - #brødtekst[a funeral or memorial service for close family]
+            - #brødtekst[other serious personal or family reasons (strong welfare reasons)]
+        - #brødtekst[Only your Nav counsellor can approve the absence — not the programme provider.]
 
         #brødtekst[*Other absence*]
-        - #brødtekst[Please select “other absence” if you were absent for all or part of a day with employment scheme activities.]
-        - #brødtekst[Please select “other absence” if you do not attend the agreed programme or activity, or if you do not participate in other activities that have been agreed with Nav.]
-        - #brødtekst[Please select “other absence” if you worked instead of participating in employment scheme activities. For example: Your agreed employment scheme participation is from 09:00 to 15:00, and you worked from 09:00 to 10:00 instead of participating in employment scheme activities the entire day.]
-        - #brødtekst[Please select “other absence” if you took time off/went on holiday outside of the scheduled holiday periods for the employment scheme.]
-        - #brødtekst[Please select “other absence” if you are waiting for approval of your absence. You can always change your employment status form later after your Nav counsellor has approved your absence.]
+        - #brødtekst[You were absent for all or part of a scheme day.]
+        - #brødtekst[You did not attend the agreed programme or activity, or did not do other activities agreed with Nav.]
+        - #brødtekst[You worked instead of taking part in the scheme. Example: Your agreed time is 09:00–15:00, and you worked 09:00–10:00 instead of attending for the full agreed time.]
+        - #brødtekst[You took time off or went on holiday outside the scheduled holiday periods.]
+        - #brødtekst[You are waiting for Nav to approve your absence. You can change the form later once your Nav counsellor has approved it.]
     ]
 ]
 
 #block(below: space-26)[
     #h2([How to edit your employment status form])
     #brødtekst[
-        Below, you can see what you previously registered in the employment status form. Update the selections on the days where the information is incorrect. After you submit the changes, they will be processed before any adjustments are made to your payment.
+        Below, you can see what you reported before. Change the days where the information is wrong. After you submit, Nav will review your changes before making any adjustment to your payment.
     ]
 ]
 

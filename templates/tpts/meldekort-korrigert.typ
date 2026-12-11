@@ -34,13 +34,13 @@
     #shadowBox[
         #h3("Når skal jeg velge sykdom?")
         #brødtekst[*Syk*]
-        - #brødtekst[Du skal velge «syk» hvis du har vært for syk til å kunne delta på tiltaksdagen. Du kan ha rett til tiltakspenger når du er syk. Det er derfor viktig at du melder om dette.]
-        - #brødtekst[Du får utbetalt full stønad de 3 første dagene du er syk. Er du syk mer enn 3 dager, får du utbetalt 75 prosent av full stønad resten av arbeidsgiverperioden. En arbeidsgiverperiode er på til sammen 16 virkedager.]
+        - #brødtekst[Du skal velge «egen sykdom» hvis du har vært for syk til å kunne delta på tiltaksdagen. Du kan ha rett til tiltakspenger når du er syk. Det er derfor viktig at du melder om dette.]
+        - #brødtekst[Du får utbetalt full stønad de 3 første dagene du er syk. Er du syk mer enn 3 dager, får du utbetalt 75 prosent av full stønad resten av arbeidsgiverperioden (de første 16 virkedagene du er syk).]
         - #brødtekst[Du må ha sykmelding for å ha rett til tiltakspenger i mer enn 3 dager.]
 
         #brødtekst[*Sykt barn eller syk barnepasser*]
         - #brødtekst[Du skal velge «sykt barn eller syk barnepasser» hvis du ikke kunne delta på tiltaksdagen fordi barnet ditt eller barnets barnepasser var syk.]
-        - #brødtekst[Det er de samme reglene som gjelder for sykt barn/barnepasser som ved egen sykdom. Det vil si at du har rett til full utbetaling de tre første dagene og 75 prosent resten av arbeidsgiverperioden.]
+        - #brødtekst[Det er de samme reglene som gjelder for sykt barn/barnepasser som ved egen sykdom. Det vil si at du har rett til full utbetaling de 3 første dagene og 75 prosent resten av arbeidsgiverperioden (de første 16 virkedagene).]
         - #brødtekst[Du må sende legeerklæring for barnet ditt eller bekreftelse fra barnepasseren fra dag 4 for å ha rett til tiltakspenger i mer enn 3 dager.]
     ]
 

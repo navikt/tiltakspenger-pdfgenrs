@@ -104,7 +104,7 @@ INNHOLDSKRAV = {
         "forbyr": ["Med vennlig hilsen", "Meldekort-ID", "Ikke besvart", "Lørdag"],
     },
     "meldekort-v2-en": {
-        "krever": ["Received: 15 October 2024 at 13:05", "Employment status form for week 40 and 41", "You have 10 days with employment scheme activities in this period.", "Days you participated in the employment scheme:", "Days with paid work as part of the employment scheme:", "Week 41 (07.10.2024 - 13.10.2024)", "Absence approved by Nav", "I confirm that I have provided correct information."],
+        "krever": ["Received: 15 October 2024 at 13:05", "Employment status form for weeks 40 and 41", "You have 10 days with employment scheme activities in this period.", "Days you participated in the employment scheme:", "Days with paid work as part of the employment scheme:", "Week 41 (07.10.2024 - 13.10.2024)", "Absence approved by Nav", "I confirm that I have provided correct information."],
         "forbyr": ["form ID", "No report", "Saturday"],
     },
     "soknad": {
