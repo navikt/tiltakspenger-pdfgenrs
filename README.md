@@ -14,6 +14,12 @@ Flagget `--build` brukes for å bygge imaget på nytt, som vil si at applikasjon
 
 * Pdfgenrs er også en del av skriptet `up.sh` i metarepoet og startes derfra.
 
+## Konfigurasjon
+
+* `REQUEST_BODY_LIMIT_BYTES` setter maksimal størrelse på én request.
+  I Docker-imaget er verdien `10485760` byte (10 MiB).
+  Grensen gjelder hver enkelt fil eller rendret PDF-side, ikke hele søknaden.
+
 ## Teste brevmalene
 
 Kjør `./run_tests.sh`.
