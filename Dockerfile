@@ -1,7 +1,7 @@
 # Dockerfile
 # Digest-pinnet, så referansen er uforanderlig: en tagg kan flyttes, en digest kan ikke.
 # Dependabot bumper tagg og digest sammen.
-FROM ghcr.io/navikt/pdfgenrs:1.0.51@sha256:0ac12896cc0d9cf7e63e0350270f713aa9c0da268a89d407560deb3838fe92d4
+FROM ghcr.io/navikt/pdfgenrs:1.0.62@sha256:7ea4e5171fa66a87d383b5b04c00e5c53fd798fd43568e00c53a6661148eb167
 
 # Søknadsvedleggene konverteres bilde → PDF via /api/v1/genpdf/image, og serverens default på 2 MiB er for lavt for dem.
 # Grensen gjelder per request (RequestBodyLimitLayer), altså hver enkelt fil og hver enkelt rendrede PDF-side — ikke hele søknaden.
